@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/icons/">
+        <file>text/bold.png</file>
+        <file>text/color.png</file>
+        <file>text/italic.png</file>
+        <file>text/underline.png</file>
+    </qresource>
+</RCC>

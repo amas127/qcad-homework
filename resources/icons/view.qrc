@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/icons/">
+        <file>view/panDynamic.png</file>
+        <file>view/zoomAll.png</file>
+        <file>view/zoomDynamic.png</file>
+        <file>view/zoomIn.png</file>
+        <file>view/zoomOut.png</file>
+    </qresource>
+</RCC>

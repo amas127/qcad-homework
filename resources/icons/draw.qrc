@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/icons/">
+        <file>draw/arc.png</file>
+        <file>draw/circle.png</file>
+        <file>draw/ellipse.png</file>
+        <file>draw/floodfill.png</file>
+        <file>draw/linefill.png</file>
+        <file>draw/line.png</file>
+        <file>draw/polygon.png</file>
+        <file>draw/rect.png</file>
+        <file>draw/text.png</file>
+    </qresource>
+</RCC>

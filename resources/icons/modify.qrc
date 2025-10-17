@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/icons/">
+        <file>modify/mirror.png</file>
+        <file>modify/move.png</file>
+        <file>modify/remove.png</file>
+        <file>modify/rotate.png</file>
+        <file>modify/select.png</file>
+    </qresource>
+</RCC>

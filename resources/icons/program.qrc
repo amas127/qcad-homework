@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons/">
+        <file>program/quit.png</file>
+    </qresource>
+</RCC>

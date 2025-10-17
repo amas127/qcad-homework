@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/icons/">
+        <file>layer/sendBack.png</file>
+        <file>layer/sendFront.png</file>
+    </qresource>
+</RCC>
